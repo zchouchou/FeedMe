@@ -1,0 +1,179 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d0d73d950f52af9e84841e0892a0187bfcdd6381f2b593dd0f782c78165ea466/magnitudedev/magnitude\" referrerpolicy=\"no-referrer\"><br>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.<br><br>Language: Rust<br>Stars: 18053<br>Forks: 1536",
+      "contentSnippet": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\nLanguage: Rust\nStars: 18053\nForks: 1536",
+      "creator": "magnitudedev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jesdga95/basalt",
+      "link": "https://github.com/jesdga95/basalt",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/4f0bb12babe34aa989bc940a4ee92bbef09628f403142c2089c1a24c5b4f5567/jesdga95/basalt\" referrerpolicy=\"no-referrer\"><br>Local inference engine optimized for NVIDIA Blackwell<br><br>Language: C++<br>Stars: 6310<br>Forks: 1115",
+      "contentSnippet": "Local inference engine optimized for NVIDIA Blackwell\nLanguage: C++\nStars: 6310\nForks: 1115",
+      "creator": "jesdga95",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/30978fb479ebc00898a1f09273e61a39c7355bf16471741b840b48bf7afd532a/BitterSecurity/Decepticon\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 11178<br>Forks: 2017",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 11178\nForks: 2017",
+      "creator": "BitterSecurity",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653\" referrerpolicy=\"no-referrer\"><br>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica<br><br>Language: Python<br>Stars: 23591<br>Forks: 2310",
+      "contentSnippet": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nLanguage: Python\nStars: 23591\nForks: 2310",
+      "creator": "langbot-app",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 22975<br>Forks: 1732",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 22975\nForks: 1732",
+      "creator": "thesysdev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Niko1221/Strata",
+      "link": "https://github.com/Niko1221/Strata",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3252f856ed9d5fdf105c4cbd5465e28658dc825e01741934afd61be5029a29e5/Niko1221/Strata\" referrerpolicy=\"no-referrer\"><br>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.<br><br>Language: C++<br>Stars: 61156<br>Forks: 7011",
+      "contentSnippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\nLanguage: C++\nStars: 61156\nForks: 7011",
+      "creator": "Niko1221",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/2cbf12e4de7a10f117997f213ab0a22a41ebc2adb93b9838205323c74d3b6cd7/andrewyng/openworker\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Python<br>Stars: 23283<br>Forks: 3422",
+      "contentSnippet": "Language: Python\nStars: 23283\nForks: 3422",
+      "creator": "andrewyng",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5\" referrerpolicy=\"no-referrer\"><br>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.<br><br>Language: TypeScript<br>Stars: 33835<br>Forks: 2907",
+      "contentSnippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\nLanguage: TypeScript\nStars: 33835\nForks: 2907",
+      "creator": "Infisical",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/37163fa9f9daddf7782725ef7463a5525be5fd3418216bd7fff13a6c874ba356/stablyai/orca\" referrerpolicy=\"no-referrer\"><br>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.<br><br>Language: TypeScript<br>Stars: 177053<br>Forks: 11404",
+      "contentSnippet": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\nLanguage: TypeScript\nStars: 177053\nForks: 11404",
+      "creator": "stablyai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3efa97d34df3faf46c96edfd37762a21a9a00105e6c65aaef1d99eb92aa30520/mksglu/context-mode\" referrerpolicy=\"no-referrer\"><br>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.<br><br>Language: JavaScript<br>Stars: 37469<br>Forks: 2518",
+      "contentSnippet": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\nLanguage: JavaScript\nStars: 37469\nForks: 2518",
+      "creator": "mksglu",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/1e288575738f1bf02e20133609c3bc90ea2109b959a66109a311baf1eb61bded/jundot/omlx\" referrerpolicy=\"no-referrer\"><br>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar<br><br>Language: Python<br>Stars: 25545<br>Forks: 2591",
+      "contentSnippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\nLanguage: Python\nStars: 25545\nForks: 2591",
+      "creator": "jundot",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/509df4dc769605213908c8bf1091344f204dfee478825a9717b5894cc409866e/VoltAgent/awesome-design-md\" referrerpolicy=\"no-referrer\"><br>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.<br><br>Language: Unknown<br>Stars: 139449<br>Forks: 15171",
+      "contentSnippet": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\nLanguage: Unknown\nStars: 139449\nForks: 15171",
+      "creator": "VoltAgent",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "PurpleDoubleD/locally-uncensored",
+      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227\" referrerpolicy=\"no-referrer\"><br>The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.<br><br>Language: TypeScript<br>Stars: 8084<br>Forks: 1134",
+      "contentSnippet": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.\nLanguage: TypeScript\nStars: 8084\nForks: 1134",
+      "creator": "PurpleDoubleD",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/478058ecd1885dd0891b1dcbe071f5dcd1c60d447befd2053b41ae4aa9a9b399/unslothai/unsloth\" referrerpolicy=\"no-referrer\"><br>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.<br><br>Language: Python<br>Stars: 83574<br>Forks: 7992",
+      "contentSnippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nLanguage: Python\nStars: 83574\nForks: 7992",
+      "creator": "unslothai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/8dc1a78ee5608759b660a741e02ab0d69bfa6b688e2629b3cd8048a2831fe549/bitcoin/bitcoin\" referrerpolicy=\"no-referrer\"><br>Bitcoin Core integration/staging tree<br><br>Language: C++<br>Stars: 92377<br>Forks: 39833",
+      "contentSnippet": "Bitcoin Core integration/staging tree\nLanguage: C++\nStars: 92377\nForks: 39833",
+      "creator": "bitcoin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "koala73/worldmonitor",
+      "link": "https://github.com/koala73/worldmonitor",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417\" referrerpolicy=\"no-referrer\"><br>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.<br><br>Language: TypeScript<br>Stars: 93257<br>Forks: 14660",
+      "contentSnippet": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nLanguage: TypeScript\nStars: 93257\nForks: 14660",
+      "creator": "koala73",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ArnasDon/wacrm",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e9ef3834014e216583ce75df9f87a69bd1a0b70b86ee82cf42515f1f649068aa/ArnasDon/wacrm\" referrerpolicy=\"no-referrer\"><br>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.<br><br>Language: TypeScript<br>Stars: 4460<br>Forks: 7898",
+      "contentSnippet": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.\nLanguage: TypeScript\nStars: 4460\nForks: 7898",
+      "creator": "ArnasDon",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-12T14:06:32.815Z"
+}

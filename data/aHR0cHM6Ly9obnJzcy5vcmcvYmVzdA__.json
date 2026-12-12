@@ -1,0 +1,309 @@
+{
+  "sourceUrl": "https://hnrss.org/best",
+  "title": "Hacker News: Best",
+  "description": "Hacker News RSS",
+  "link": "https://news.ycombinator.com/best",
+  "items": [
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "pubDate": "Fri, 11 Dec 2026 21:40:53 +0000",
+      "isoDate": "2026-12-11T21:40:53.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://moreisdifferent.blog/p/detecting-random-number-generator\">https://moreisdifferent.blog/p/detecting-random-number-generator</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859662\">https://news.ycombinator.com/item?id=50859662</a></p>\n<p>Points: 370</p>\n<p># Comments: 96</p>\n",
+      "contentSnippet": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator\nComments URL: https://news.ycombinator.com/item?id=50859662\nPoints: 370\n# Comments: 96",
+      "creator": "RachelF",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "link": "https://portablemarkdown.com",
+      "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
+      "isoDate": "2026-12-11T21:32:56.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://portablemarkdown.com\">https://portablemarkdown.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859578\">https://news.ycombinator.com/item?id=50859578</a></p>\n<p>Points: 453</p>\n<p># Comments: 203</p>\n",
+      "contentSnippet": "Article URL: https://portablemarkdown.com\nComments URL: https://news.ycombinator.com/item?id=50859578\nPoints: 453\n# Comments: 203",
+      "creator": "tilt",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
+      "isoDate": "2026-12-11T21:12:51.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859326\">https://news.ycombinator.com/item?id=50859326</a></p>\n<p>Points: 443</p>\n<p># Comments: 203</p>\n",
+      "contentSnippet": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 443\n# Comments: 203",
+      "creator": "waximabbax",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "pubDate": "Fri, 11 Dec 2026 20:17:24 +0000",
+      "isoDate": "2026-12-11T20:17:24.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131474363119800642\">https://twitter.com/GergelyOrosz/status/2131474363119800642</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50858627\">https://news.ycombinator.com/item?id=50858627</a></p>\n<p>Points: 425</p>\n<p># Comments: 108</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642\nComments URL: https://news.ycombinator.com/item?id=50858627\nPoints: 425\n# Comments: 108",
+      "creator": "rdl",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "pubDate": "Fri, 11 Dec 2026 18:57:48 +0000",
+      "isoDate": "2026-12-11T18:57:48.000Z",
+      "content": "\n<p><a href=\"https://x.com/ArtificialAnlys/status/2131467792155312418\" rel=\"nofollow\">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p>\n<p>Points: 1533</p>\n<p># Comments: 842</p>\n",
+      "contentSnippet": "https://x.com/ArtificialAnlys/status/2131467792155312418\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 1533\n# Comments: 842",
+      "creator": "sfkgtbor",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "pubDate": "Fri, 11 Dec 2026 18:53:40 +0000",
+      "isoDate": "2026-12-11T18:53:40.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://jank-lang.org/blog/2026-12-11-clojurenative/\">https://jank-lang.org/blog/2026-12-11-clojurenative/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857365\">https://news.ycombinator.com/item?id=50857365</a></p>\n<p>Points: 399</p>\n<p># Comments: 76</p>\n",
+      "contentSnippet": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/\nComments URL: https://news.ycombinator.com/item?id=50857365\nPoints: 399\n# Comments: 76",
+      "creator": "sourdecor",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "pubDate": "Fri, 11 Dec 2026 18:09:45 +0000",
+      "isoDate": "2026-12-11T18:09:45.000Z",
+      "content": "\n<p><a href=\"https://x.com/0x0SojalSec/status/2131363096803586440\" rel=\"nofollow\">https://x.com/0x0SojalSec/status/2131363096803586440</a><p><a href=\"https://x.com/frenlick/status/2131201312100688370\" rel=\"nofollow\">https://x.com/frenlick/status/2131201312100688370</a><p><a href=\"https://cybernews.com/security/nightmare-eclipse-abdelhamid-naceri-microsoft-researcher/\" rel=\"nofollow\">https://cybernews.com/security/nightmare-eclipse-abdelhamid-...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856761\">https://news.ycombinator.com/item?id=50856761</a></p>\n<p>Points: 600</p>\n<p># Comments: 363</p>\n",
+      "contentSnippet": "https://x.com/0x0SojalSec/status/2131363096803586440\nhttps://x.com/frenlick/status/2131201312100688370\nhttps://cybernews.com/security/nightmare-eclipse-abdelhamid-...\nComments URL: https://news.ycombinator.com/item?id=50856761\nPoints: 600\n# Comments: 363",
+      "creator": "g-b-r",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "UK police are using phone-extraction technology against activists",
+      "link": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+      "pubDate": "Fri, 11 Dec 2026 17:16:55 +0000",
+      "isoDate": "2026-12-11T17:16:55.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/\">https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856029\">https://news.ycombinator.com/item?id=50856029</a></p>\n<p>Points: 381</p>\n<p># Comments: 283</p>\n",
+      "contentSnippet": "Article URL: https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/\nComments URL: https://news.ycombinator.com/item?id=50856029\nPoints: 381\n# Comments: 283",
+      "creator": "latein",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "pubDate": "Fri, 11 Dec 2026 16:36:22 +0000",
+      "isoDate": "2026-12-11T16:36:22.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/jcenters/status/2131159012800626885\">https://twitter.com/jcenters/status/2131159012800626885</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50855390\">https://news.ycombinator.com/item?id=50855390</a></p>\n<p>Points: 466</p>\n<p># Comments: 322</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/jcenters/status/2131159012800626885\nComments URL: https://news.ycombinator.com/item?id=50855390\nPoints: 466\n# Comments: 322",
+      "creator": "tosh",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "pubDate": "Fri, 11 Dec 2026 15:49:40 +0000",
+      "isoDate": "2026-12-11T15:49:40.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/\">https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50854703\">https://news.ycombinator.com/item?id=50854703</a></p>\n<p>Points: 786</p>\n<p># Comments: 253</p>\n",
+      "contentSnippet": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/\nComments URL: https://news.ycombinator.com/item?id=50854703\nPoints: 786\n# Comments: 253",
+      "creator": "matthewdgreen",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "pubDate": "Fri, 11 Dec 2026 13:44:03 +0000",
+      "isoDate": "2026-12-11T13:44:03.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131369752366821563\">https://twitter.com/GergelyOrosz/status/2131369752366821563</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852885\">https://news.ycombinator.com/item?id=50852885</a></p>\n<p>Points: 395</p>\n<p># Comments: 137</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563\nComments URL: https://news.ycombinator.com/item?id=50852885\nPoints: 395\n# Comments: 137",
+      "creator": "frostbyte64",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "link": "https://cryptography-letter.ai",
+      "pubDate": "Fri, 11 Dec 2026 13:13:34 +0000",
+      "isoDate": "2026-12-11T13:13:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://cryptography-letter.ai\">https://cryptography-letter.ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852427\">https://news.ycombinator.com/item?id=50852427</a></p>\n<p>Points: 469</p>\n<p># Comments: 140</p>\n",
+      "contentSnippet": "Article URL: https://cryptography-letter.ai\nComments URL: https://news.ycombinator.com/item?id=50852427\nPoints: 469\n# Comments: 140",
+      "creator": "johnwards",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "pubDate": "Fri, 11 Dec 2026 12:28:05 +0000",
+      "isoDate": "2026-12-11T12:28:05.000Z",
+      "content": "\n<p>See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852005\">https://news.ycombinator.com/item?id=50852005</a></p>\n<p>Points: 2015</p>\n<p># Comments: 971</p>\n",
+      "contentSnippet": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 2015\n# Comments: 971",
+      "creator": "theorchid",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "pubDate": "Fri, 11 Dec 2026 12:16:48 +0000",
+      "isoDate": "2026-12-11T12:16:48.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50851912\">https://news.ycombinator.com/item?id=50851912</a></p>\n<p>Points: 399</p>\n<p># Comments: 162</p>\n",
+      "contentSnippet": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\nComments URL: https://news.ycombinator.com/item?id=50851912\nPoints: 399\n# Comments: 162",
+      "creator": "notfried",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "pubDate": "Fri, 11 Dec 2026 08:57:01 +0000",
+      "isoDate": "2026-12-11T08:57:01.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://openface.co/\">https://openface.co/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850418\">https://news.ycombinator.com/item?id=50850418</a></p>\n<p>Points: 961</p>\n<p># Comments: 184</p>\n",
+      "contentSnippet": "Article URL: https://openface.co/\nComments URL: https://news.ycombinator.com/item?id=50850418\nPoints: 961\n# Comments: 184",
+      "creator": "RachelF",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "pubDate": "Fri, 11 Dec 2026 08:17:03 +0000",
+      "isoDate": "2026-12-11T08:17:03.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://eaton-works.com/2026/12/10/god-mode-at-the-border/\">https://eaton-works.com/2026/12/10/god-mode-at-the-border/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850084\">https://news.ycombinator.com/item?id=50850084</a></p>\n<p>Points: 498</p>\n<p># Comments: 170</p>\n",
+      "contentSnippet": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/\nComments URL: https://news.ycombinator.com/item?id=50850084\nPoints: 498\n# Comments: 170",
+      "creator": "matteason",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "pubDate": "Fri, 11 Dec 2026 05:00:21 +0000",
+      "isoDate": "2026-12-11T05:00:21.000Z",
+      "content": "\n<p><a href=\"https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50848787\">https://news.ycombinator.com/item?id=50848787</a></p>\n<p>Points: 1123</p>\n<p># Comments: 197</p>\n",
+      "contentSnippet": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...\nComments URL: https://news.ycombinator.com/item?id=50848787\nPoints: 1123\n# Comments: 197",
+      "creator": "lxe",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "pubDate": "Fri, 11 Dec 2026 02:39:54 +0000",
+      "isoDate": "2026-12-11T02:39:54.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 952</p>\n<p># Comments: 489</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 952\n# Comments: 489",
+      "creator": "toss1",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "link": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "pubDate": "Fri, 11 Dec 2026 01:58:35 +0000",
+      "isoDate": "2026-12-11T01:58:35.000Z",
+      "content": "\n<p><a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847550\">https://news.ycombinator.com/item?id=50847550</a></p>\n<p>Points: 526</p>\n<p># Comments: 286</p>\n",
+      "contentSnippet": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 526\n# Comments: 286",
+      "creator": "hackthemack",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Bring back netbooks please",
+      "link": "https://jetgirl.art/bring-back-netbooks-please/",
+      "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
+      "isoDate": "2026-12-10T20:48:43.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://jetgirl.art/bring-back-netbooks-please/\">https://jetgirl.art/bring-back-netbooks-please/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844197\">https://news.ycombinator.com/item?id=50844197</a></p>\n<p>Points: 593</p>\n<p># Comments: 573</p>\n",
+      "contentSnippet": "Article URL: https://jetgirl.art/bring-back-netbooks-please/\nComments URL: https://news.ycombinator.com/item?id=50844197\nPoints: 593\n# Comments: 573",
+      "creator": "speckx",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "link": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "pubDate": "Thu, 10 Dec 2026 20:38:34 +0000",
+      "isoDate": "2026-12-10T20:38:34.000Z",
+      "content": "\n<p><a href=\"https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc\" rel=\"nofollow\">https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844068\">https://news.ycombinator.com/item?id=50844068</a></p>\n<p>Points: 448</p>\n<p># Comments: 443</p>\n",
+      "contentSnippet": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime...\nComments URL: https://news.ycombinator.com/item?id=50844068\nPoints: 448\n# Comments: 443",
+      "creator": "illidan1000",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Visualizing code helps a lot",
+      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
+      "isoDate": "2026-12-10T20:24:57.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot\">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843876\">https://news.ycombinator.com/item?id=50843876</a></p>\n<p>Points: 363</p>\n<p># Comments: 117</p>\n",
+      "contentSnippet": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot\nComments URL: https://news.ycombinator.com/item?id=50843876\nPoints: 363\n# Comments: 117",
+      "creator": "robimoller",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
+      "isoDate": "2026-12-10T20:13:06.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843712\">https://news.ycombinator.com/item?id=50843712</a></p>\n<p>Points: 777</p>\n<p># Comments: 405</p>\n",
+      "contentSnippet": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\nComments URL: https://news.ycombinator.com/item?id=50843712\nPoints: 777\n# Comments: 405",
+      "creator": "gwehrli",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Attention really is all you need",
+      "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
+      "isoDate": "2026-12-10T20:01:47.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://nickalexander.org/attention-really-is-all-you-need.html\">https://nickalexander.org/attention-really-is-all-you-need.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843521\">https://news.ycombinator.com/item?id=50843521</a></p>\n<p>Points: 817</p>\n<p># Comments: 286</p>\n",
+      "contentSnippet": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html\nComments URL: https://news.ycombinator.com/item?id=50843521\nPoints: 817\n# Comments: 286",
+      "creator": "nick007",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Worst Car Rental Ever",
+      "link": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "pubDate": "Thu, 10 Dec 2026 19:44:36 +0000",
+      "isoDate": "2026-12-10T19:44:36.000Z",
+      "content": "\n<p>Article URL: <a href=\"http://blog.rongarret.info/2026/12/worst-car-rental-ever.html\">http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843242\">https://news.ycombinator.com/item?id=50843242</a></p>\n<p>Points: 700</p>\n<p># Comments: 436</p>\n",
+      "contentSnippet": "Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html\nComments URL: https://news.ycombinator.com/item?id=50843242\nPoints: 700\n# Comments: 436",
+      "creator": "lisper",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "pubDate": "Thu, 10 Dec 2026 19:17:07 +0000",
+      "isoDate": "2026-12-10T19:17:07.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842801\">https://news.ycombinator.com/item?id=50842801</a></p>\n<p>Points: 388</p>\n<p># Comments: 239</p>\n",
+      "contentSnippet": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\nComments URL: https://news.ycombinator.com/item?id=50842801\nPoints: 388\n# Comments: 239",
+      "creator": "u1hcw9nx",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Evangelion UI",
+      "link": "https://www.ff.bio/ui/evangelion",
+      "pubDate": "Thu, 10 Dec 2026 18:28:53 +0000",
+      "isoDate": "2026-12-10T18:28:53.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.ff.bio/ui/evangelion\">https://www.ff.bio/ui/evangelion</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842081\">https://news.ycombinator.com/item?id=50842081</a></p>\n<p>Points: 1064</p>\n<p># Comments: 193</p>\n",
+      "contentSnippet": "Article URL: https://www.ff.bio/ui/evangelion\nComments URL: https://news.ycombinator.com/item?id=50842081\nPoints: 1064\n# Comments: 193",
+      "creator": "frownyface",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "pubDate": "Thu, 10 Dec 2026 18:25:25 +0000",
+      "isoDate": "2026-12-10T18:25:25.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care\">https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842022\">https://news.ycombinator.com/item?id=50842022</a></p>\n<p>Points: 607</p>\n<p># Comments: 441</p>\n",
+      "contentSnippet": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care\nComments URL: https://news.ycombinator.com/item?id=50842022\nPoints: 607\n# Comments: 441",
+      "creator": "anigbrowl",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "pubDate": "Thu, 10 Dec 2026 17:17:34 +0000",
+      "isoDate": "2026-12-10T17:17:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50841026\">https://news.ycombinator.com/item?id=50841026</a></p>\n<p>Points: 583</p>\n<p># Comments: 294</p>\n",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\nComments URL: https://news.ycombinator.com/item?id=50841026\nPoints: 583\n# Comments: 294",
+      "creator": "acossta",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Qwen-SVG",
+      "link": "https://github.com/QwenLM/Qwen-SVG",
+      "pubDate": "Thu, 10 Dec 2026 12:50:21 +0000",
+      "isoDate": "2026-12-10T12:50:21.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/QwenLM/Qwen-SVG\">https://github.com/QwenLM/Qwen-SVG</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50837516\">https://news.ycombinator.com/item?id=50837516</a></p>\n<p>Points: 753</p>\n<p># Comments: 108</p>\n",
+      "contentSnippet": "Article URL: https://github.com/QwenLM/Qwen-SVG\nComments URL: https://news.ycombinator.com/item?id=50837516\nPoints: 753\n# Comments: 108",
+      "creator": "theanonymousone",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-12T14:06:24.424Z"
+}
