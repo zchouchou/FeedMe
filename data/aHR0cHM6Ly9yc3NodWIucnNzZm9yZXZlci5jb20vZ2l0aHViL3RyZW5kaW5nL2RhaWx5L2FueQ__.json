@@ -1,0 +1,159 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "Thysrael/Horizon",
+      "link": "https://github.com/Thysrael/Horizon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/4b3c0ba1616072bf85c4e42b68ca84846b8804dfc47683299b96a91a4dc27641/Thysrael/Horizon\" referrerpolicy=\"no-referrer\"><br>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达<br><br>Language: Python<br>Stars: 18393<br>Forks: 2596",
+      "contentSnippet": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\nLanguage: Python\nStars: 18393\nForks: 2596",
+      "creator": "Thysrael",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ccch1mneyyy/dsh-Go",
+      "link": "https://github.com/ccch1mneyyy/dsh-Go",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/60d2e6beefb241c073f181f6f24b05e651e284a0c4a6eebd837f8bfc8aa7961b/ccch1mneyyy/dsh-Go\" referrerpolicy=\"no-referrer\"><br>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。<br><br>Language: Dart<br>Stars: 78143<br>Forks: 3255",
+      "contentSnippet": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\nLanguage: Dart\nStars: 78143\nForks: 3255",
+      "creator": "ccch1mneyyy",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "google-gemini/demolab",
+      "link": "https://github.com/google-gemini/demolab",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d08f535da23e5bed574c8f0e911bf1547123f8ded7606ca1dd1ef93f7ece7d84/google-gemini/demolab\" referrerpolicy=\"no-referrer\"><br>Skills, prompts, and scripts used to build and reproduce Gemini model demos<br><br>Language: JavaScript<br>Stars: 10300<br>Forks: 641",
+      "contentSnippet": "Skills, prompts, and scripts used to build and reproduce Gemini model demos\nLanguage: JavaScript\nStars: 10300\nForks: 641",
+      "creator": "google-gemini",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "alibaba/open-code-review",
+      "link": "https://github.com/alibaba/open-code-review",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d\" referrerpolicy=\"no-referrer\"><br>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.<br><br>Language: Go<br>Stars: 61342<br>Forks: 4745",
+      "contentSnippet": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\nLanguage: Go\nStars: 61342\nForks: 4745",
+      "creator": "alibaba",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "mlflow/mlflow",
+      "link": "https://github.com/mlflow/mlflow",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/136202695/beb114fb-3a2d-42bc-b7e0-cc7825d5be22\" referrerpolicy=\"no-referrer\"><br>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.<br><br>Language: Python<br>Stars: 30376<br>Forks: 6851",
+      "contentSnippet": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\nLanguage: Python\nStars: 30376\nForks: 6851",
+      "creator": "mlflow",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432\" referrerpolicy=\"no-referrer\"><br>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.<br><br>Language: Python<br>Stars: 171979<br>Forks: 17884",
+      "contentSnippet": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\nLanguage: Python\nStars: 171979\nForks: 17884",
+      "creator": "nextlevelbuilder",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959\" referrerpolicy=\"no-referrer\"><br>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.<br><br>Language: Python<br>Stars: 11785<br>Forks: 1088",
+      "contentSnippet": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\nLanguage: Python\nStars: 11785\nForks: 1088",
+      "creator": "kalil0321",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Gamer92000/echo-dot-assist",
+      "link": "https://github.com/Gamer92000/echo-dot-assist",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/bf214e18c1b46ae2521274911a6e8345e81f6abeda4282972c1b2495b0bd502f/Gamer92000/echo-dot-assist\" referrerpolicy=\"no-referrer\"><br>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.<br><br>Language: C<br>Stars: 3828<br>Forks: 348",
+      "contentSnippet": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.\nLanguage: C\nStars: 3828\nForks: 348",
+      "creator": "Gamer92000",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ccch1mneyyy/dsh-TUI",
+      "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1333111893/38962da2-0233-4075-9b4a-5d409d73048b\" referrerpolicy=\"no-referrer\"><br>DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装<br><br>Language: TypeScript<br>Stars: 9725<br>Forks: 475",
+      "contentSnippet": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装\nLanguage: TypeScript\nStars: 9725\nForks: 475",
+      "creator": "ccch1mneyyy",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "pydantic/monty",
+      "link": "https://github.com/pydantic/monty",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/6c27f6080eb8de972a73ed0dbf937c94495624b22edaf2ed0e28f562d67bc757/pydantic/monty\" referrerpolicy=\"no-referrer\"><br>A secure Python sandbox, written in Rust, for code written by AI.<br><br>Language: Rust<br>Stars: 10287<br>Forks: 610",
+      "contentSnippet": "A secure Python sandbox, written in Rust, for code written by AI.\nLanguage: Rust\nStars: 10287\nForks: 610",
+      "creator": "pydantic",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "armanlife/arman-vpn-client",
+      "link": "https://github.com/armanlife/arman-vpn-client",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1424291110/e2c5d5f2-e39c-49af-962a-bcc188b765b7\" referrerpolicy=\"no-referrer\"><br>Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.<br><br>Language: Go<br>Stars: 2573<br>Forks: 164",
+      "contentSnippet": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.\nLanguage: Go\nStars: 2573\nForks: 164",
+      "creator": "armanlife",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 26169<br>Forks: 1718",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 26169\nForks: 1718",
+      "creator": "thesysdev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "BerriAI/litellm",
+      "link": "https://github.com/BerriAI/litellm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d8bf88b67657fcaea903a2aea944d48dce4ad7a6f7c2f2341a6e7bf9e2f7af68/BerriAI/litellm\" referrerpolicy=\"no-referrer\"><br>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]<br><br>Language: Python<br>Stars: 66092<br>Forks: 14426",
+      "contentSnippet": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]\nLanguage: Python\nStars: 66092\nForks: 14426",
+      "creator": "BerriAI",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e377dccf943442800c842345a0c3309c0f19b64d8a6a55955ce313062a38e795/0x0funky/agent-sprite-forge\" referrerpolicy=\"no-referrer\"><br>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.<br><br>Language: Python<br>Stars: 7512<br>Forks: 741",
+      "contentSnippet": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nLanguage: Python\nStars: 7512\nForks: 741",
+      "creator": "0x0funky",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "pingdotgg/t3code",
+      "link": "https://github.com/pingdotgg/t3code",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/173a5aed942d96c5dfa3f5b371b3a4f9e84c9950727ed6aa671bc7b8b8b2678b/pingdotgg/t3code\" referrerpolicy=\"no-referrer\"><br>The best way to control Claude Code, Codex and more from any computer or phone<br><br>Language: TypeScript<br>Stars: 112464<br>Forks: 18524",
+      "contentSnippet": "The best way to control Claude Code, Codex and more from any computer or phone\nLanguage: TypeScript\nStars: 112464\nForks: 18524",
+      "creator": "pingdotgg",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T05:07:13.577Z"
+}

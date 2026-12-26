@@ -1,0 +1,159 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/36ca1e42dcf6ca60a09829f8837e6da855b2ae029e5b1f44b099ebf9389194ec/Leonxlnx/cinetic\" referrerpolicy=\"no-referrer\"><br>Cinematic launch films and motion design from code, directed by your coding agent.<br><br>Language: TypeScript<br>Stars: 13091<br>Forks: 814",
+      "contentSnippet": "Cinematic launch films and motion design from code, directed by your coding agent.\nLanguage: TypeScript\nStars: 13091\nForks: 814",
+      "creator": "Leonxlnx",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "deepseek-ai/3FS",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3b7288a22302eb44f87dd80eaa66b1ae9647ce07c3465c6dba3129505185f0f9/deepseek-ai/3FS\" referrerpolicy=\"no-referrer\"><br> A high-performance distributed file system designed to address the challenges of AI training and inference workloads. <br><br>Language: C++<br>Stars: 12822<br>Forks: 1344",
+      "contentSnippet": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads. \nLanguage: C++\nStars: 12822\nForks: 1344",
+      "creator": "deepseek-ai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959\" referrerpolicy=\"no-referrer\"><br>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.<br><br>Language: Python<br>Stars: 11785<br>Forks: 1088",
+      "contentSnippet": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\nLanguage: Python\nStars: 11785\nForks: 1088",
+      "creator": "kalil0321",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2\" referrerpolicy=\"no-referrer\"><br>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.<br><br>Language: Rust<br>Stars: 14511<br>Forks: 1068",
+      "contentSnippet": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\nLanguage: Rust\nStars: 14511\nForks: 1068",
+      "creator": "fastrepl",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59\" referrerpolicy=\"no-referrer\"><br>from vibe coding to agentic engineering - practice makes claude perfect<br><br>Language: HTML<br>Stars: 75949<br>Forks: 7339",
+      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nLanguage: HTML\nStars: 75949\nForks: 7339",
+      "creator": "shanraisshan",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "NVIDIA/garak",
+      "link": "https://github.com/NVIDIA/garak",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/cb6614a18048f8945b7a89985761447842288c94015a9f503ddcb2b73143f4c4/NVIDIA/garak\" referrerpolicy=\"no-referrer\"><br>the LLM vulnerability scanner<br><br>Language: Python<br>Stars: 13269<br>Forks: 1944",
+      "contentSnippet": "the LLM vulnerability scanner\nLanguage: Python\nStars: 13269\nForks: 1944",
+      "creator": "NVIDIA",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/4896ecc191543d3532f8e6c2ed0a9fda5c4877d111351c4bd96766043a00cefb/HKUDS/Vibe-Trading\" referrerpolicy=\"no-referrer\"><br>\"Vibe-Trading: Your Personal Trading Agent\"<br><br>Language: Python<br>Stars: 43764<br>Forks: 6870",
+      "contentSnippet": "\"Vibe-Trading: Your Personal Trading Agent\"\nLanguage: Python\nStars: 43764\nForks: 6870",
+      "creator": "HKUDS",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/041994641bcb533db50419a59f4d39e05687380a7bef11059b915e2fac391167/sickn33/agentic-awesome-skills\" referrerpolicy=\"no-referrer\"><br>3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.<br><br>Language: Python<br>Stars: 55085<br>Forks: 7884",
+      "contentSnippet": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nLanguage: Python\nStars: 55085\nForks: 7884",
+      "creator": "sickn33",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Ray-lea/Argus",
+      "link": "https://github.com/Ray-lea/Argus",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1415551131/a125a60a-a017-4ffe-92c7-a21cd426dc83\" referrerpolicy=\"no-referrer\"><br>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.<br><br>Language: Rust<br>Stars: 37598<br>Forks: 1226",
+      "contentSnippet": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\nLanguage: Rust\nStars: 37598\nForks: 1226",
+      "creator": "Ray-lea",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "immich-app/immich",
+      "link": "https://github.com/immich-app/immich",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd\" referrerpolicy=\"no-referrer\"><br>High performance self-hosted photo and video management solution.<br><br>Language: TypeScript<br>Stars: 124143<br>Forks: 8094",
+      "contentSnippet": "High performance self-hosted photo and video management solution.\nLanguage: TypeScript\nStars: 124143\nForks: 8094",
+      "creator": "immich-app",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "anomalyco/rune",
+      "link": "https://github.com/anomalyco/rune",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/400e109c31ad649b2177e27293f3454168694f814d1ac56ad019e4b6fa9ff60e/anomalyco/rune\" referrerpolicy=\"no-referrer\"><br>Rune: Native UI framework<br><br>Language: Rust<br>Stars: 14715<br>Forks: 684",
+      "contentSnippet": "Rune: Native UI framework\nLanguage: Rust\nStars: 14715\nForks: 684",
+      "creator": "anomalyco",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/9782b33c5fd328615cd042123b3517ceb252471c971cf63c4daa4ea71acb4211/google-gemini/gemini-skills\" referrerpolicy=\"no-referrer\"><br>Skills for the Gemini API, SDK and model/agent interactions<br><br>Language: Python<br>Stars: 8238<br>Forks: 812",
+      "contentSnippet": "Skills for the Gemini API, SDK and model/agent interactions\nLanguage: Python\nStars: 8238\nForks: 812",
+      "creator": "google-gemini",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "1jehuang/jcode",
+      "link": "https://github.com/1jehuang/jcode",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/91594d71dfff2aaa32d8dc8394d350ba5fbbfc4d36a9b2b49c53e4e92876a42c/1jehuang/jcode\" referrerpolicy=\"no-referrer\"><br>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows<br><br>Language: Rust<br>Stars: 24111<br>Forks: 2815",
+      "contentSnippet": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows\nLanguage: Rust\nStars: 24111\nForks: 2815",
+      "creator": "1jehuang",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "0x4m4/hexstrike-ai",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/354f73fb39f905f89ad125bc196a7c261e15a77013110e84f81f0815bc2bf5dc/0x4m4/hexstrike-ai\" referrerpolicy=\"no-referrer\"><br>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.<br><br>Language: Python<br>Stars: 16887<br>Forks: 3417",
+      "contentSnippet": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.\nLanguage: Python\nStars: 16887\nForks: 3417",
+      "creator": "0x4m4",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Jakubantalik/transitions.dev",
+      "link": "https://github.com/Jakubantalik/transitions.dev",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/95c05fc9ba2f6c8077953a31785800477596b55630c8d9ba8735b3785644c79d/Jakubantalik/transitions.dev\" referrerpolicy=\"no-referrer\"><br>UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.<br><br>Language: HTML<br>Stars: 8072<br>Forks: 375",
+      "contentSnippet": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.\nLanguage: HTML\nStars: 8072\nForks: 375",
+      "creator": "Jakubantalik",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T05:07:15.851Z"
+}
